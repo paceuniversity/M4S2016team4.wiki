@@ -2,7 +2,7 @@
 En 1999 par exemple, le taux de prévalence du phénomène de la dépigmentation de la peau chez les femmes sénégalaises était de 67%.
 D’après http://ansm.sante.fr Les analyses effectuées sur plus de 160 produits ont mis en évidence des proportions élevées de produits non conformes à la réglementation des produits cosmétiques et dangereux pour la santé en raison de la présence de substances interdites : environ 30 % en 2009 et 40 % en 2010. 
 Ces produits (sous forme de crèmes, gels, laits corporels ou savons) sont utilisés seuls ou en association. Ils sont en général appliqués sur tout le corps (plus rarement sur les parties découvertes seulement), une ou plusieurs fois par jour, le plus souvent durant plusieurs années.
-C’est pourquoi nous avons pensé à **Tarruna**, une application mobile.
+C’est pourquoi nous avons pensé à **Taaruna**, une application mobile.
 
 2. Jasmine âgée de 17 ans est une jeune fille et comme les jeunes filles de son âge, elle a besoin de se sentir belle. Disposant d’un smartphone l’utilisant près de 80% de son temps. Cette solution va lui permettre d’avoir des conseils avisés sur la beauté et les différents produits qu’elle peut utiliser et comment les utilisés suivant les circonstances.
 
